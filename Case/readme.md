@@ -19,6 +19,6 @@ The script evaluates the five fine-tuned checkpoints for each protein, selects t
 
 ## Reproduction Results
 
-The `predict.png` file in this directory contains a screenshot of our local reproduction test results.
+The `predict.jpg` file in this directory contains a screenshot of our local reproduction test results.
 
 The reproduced RMSE values are consistent with those reported in the original paper, confirming that the reported case-study results can be reproduced using our official prediction pipeline.
