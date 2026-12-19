@@ -112,9 +112,8 @@ Our paper has been accepted at **ICLR 2027**. If you use CryoProt in your resear
 
 ```bibtex
 @inproceedings{luo2027cryoprot,
-  title     = {{CryoProt}: A Protein Pretraining Framework with Cross-Box Interactions on {Cryo-EM} Density Maps},
-  author    = {Luo, Dan and Lin, Xuan and Zhou, Peng and Zhu, Junwen and
-               Ma, Tengfei and Zeng, Xiangxiang and Liu, Yiping},
+  title     = {CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps},
+  author    = {Dan Luo, Xuan Lin, Peng Zhou, Junwen Zhu, Tengfei Ma, Xiangxiang Zeng, Yiping Liu},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
 }
