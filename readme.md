@@ -108,11 +108,21 @@ python -m Case.predict
 
 ## 📬 Citation
 
+Our paper has been accepted at **ICLR 2027**. If you use CryoProt in your research, please cite our work.
 
+```bibtex
+@inproceedings{luo2027cryoprot,
+  title     = {{CryoProt}: A Protein Pretraining Framework with Cross-Box Interactions on {Cryo-EM} Density Maps},
+  author    = {Luo, Dan and Lin, Xuan and Zhou, Peng and Zhu, Junwen and
+               Ma, Tengfei and Zeng, Xiangxiang and Liu, Yiping},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}
+```
 
 ------
 
 ## 📧 Contact
 
-For questions or issues, please contact the project maintainers.
+For questions or issues, please contact danluo.ac@foxmail.com
 
